@@ -1,0 +1,46 @@
+notes
+HOW DOES REACT WORKS
+
+Root Component
+
+Virtual DOM (react is fast because of this)
+basiclly bich m h code nd actual dom ke
+React creates in memory structure
+lightweight representation where each node stand for a component and its attributes
+
+Reconciliation Process
+when component data changes, react updates the virtual dom's state to mirror tese changes
+then compares current and previous versions of virtual dom
+identifies the specific nodes
+only these nodes updates in real browser dom, making it efficient.
+
+react and react dom
+actual updating of browser dom is not done by react , is done by react-dm library
+react is building component and dom is converting that to actual dom (html me convert krti h)
+
+root element
+root div acts as a container for react app
+
+strict mode component
+dont have any visual representation
+purpose is to spot potential issue in your react app
+
+platform independence
+react dom helps to build ui's using react
+
+
+React,Angular,Vue
+
+React is a library while angular and vue are frameworks
+lib=specific functionality
+framework=set of tools and guidelines
+react speciality
+crafting dynamic,interactive UIs
+it doesnt handle routing,http calls,state managementh
+
+
+
+FORM
+
+event.preventDefault();
+onSubmit={handleButtonClicked}

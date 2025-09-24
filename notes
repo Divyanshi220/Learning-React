@@ -1,0 +1,36 @@
+react-icon
+install package
+npm install react-icons -save
+use icon
+import {iconname} from "react-icons/fc"
+
+context api
+prop drilling: bht saare children bs prop lere or pass krre na unhe pta ye prop kis kaam ke kyu dia jare or kon use krega
+
+use Reducer
+is a hook that offers more control over state operations compares to useState,especially for complex state logic
+Components: 1-Reducer(pure function) bhr ki koi bhi chiz se lene dena ni h bs jo dia= function that takes the current state and an action and returns a new state
+2-Action object describing what happened,
+
+use Effect
+
+second argument
+[] => run at initial render
+..nothing.. => run at initial render, run after every re render
+[data] => run at initial re render, jab bhi jo o dependency list me dia change hoga to chlega
+
+useEffect handles side effects like data fetching or event listeners.
+by providing dependency array, useEffect will only run when specified variables change.
+
+useCallback hook
+function baar baar obj na banaye aisana lge ye nya jbki same h
+function yaad rahe same
+prevents infinite loops
+baar baar function ko define ni krta
+
+use memoHook
+caches result of expensive calculations to enhance performance
+only re computes the memoized value
+baar baar calculation ko define ni krta
+
+custom hooks

@@ -1,0 +1,11 @@
+.kg-items{
+  background-color: rgb(175, 175, 248); /* light blue background */
+  margin: 5px 0;
+  border-radius: 5px;
+}
+.kg-span{
+    color:#ffc0cb;
+} 
+.button{
+    float:right;
+}
